@@ -8,7 +8,7 @@
 <body>
     <h1>入力内容の確認</h1>
     <?php
-    if($_SERVER["REQUEST_METHOD"]==="POST")
+    if($_SERVER["REQUEST_METHOD"]==="POST") {
         $username = $_POST["username"];
         $age = $_POST["age"];
         $phone = $_POST["phone"];
@@ -16,7 +16,7 @@
         $address = $_POST["address"];
         $question = $_POST["question"];
         $gender = $_POST["gender"];
-
+    }
 
 
         //バリデーション
