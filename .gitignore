@@ -1,0 +1,15 @@
+# VS Code関連
+.vscode/
+.cursor/
+
+# Live Serverや拡張機能の一時ファイル
+*.log
+*.tmp
+
+# OSごとの不要ファイル
+Thumbs.db
+.DS_Store
+
+# PHP環境で不要なキャッシュ
+*.bak
+*.swp
